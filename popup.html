@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M.AI.S · Xuất cookie</title><link rel="stylesheet" href="popup.css"></head>
+<body><main>
+ <header><img src="icons/icon48.png" alt="" width="44" height="44"><div><h1>Xuất cookie</h1><p>M.AI.S · Muse</p></div><span class="version">v1.0.2</span><button type="button" id="expand" class="secondary" title="Mở addon trong tab rộng, giữ đúng phiên của tab gốc">↗ Mở rộng</button></header>
+ <div class="workspace"><section class="setup"><div class="card"><label for="provider">Nhà cung cấp</label><div class="source-row"><select id="provider"><option value="muse">Muse</option></select><button type="button" id="open-site" class="secondary">Mở trang đăng nhập</button></div><p id="context" class="muted">Lấy cookie trong hồ sơ trình duyệt đang dùng.</p>
+ <label for="account-label">Tên tài khoản <span class="muted">· tùy chọn, dùng đặt tên file</span></label><input id="account-label" type="text" maxlength="60" placeholder="Ví dụ: Muse chính" autocomplete="off" spellcheck="false">
+ <button type="button" id="read" class="primary full">Lấy cookie Muse</button></div>
+ <p id="status" class="status" role="status" aria-live="polite">Đăng nhập trên trang cần lấy cookie, rồi bấm Lấy cookie.</p>
+ <details id="diagnostics" hidden><summary>Thông tin kiểm tra · không chứa giá trị cookie</summary><pre id="diagnostic-text"></pre></details></section>
+ <div class="card output"><div id="empty-result"><strong>Cookie sẽ hiển thị tại đây</strong><p>Chọn nhà cung cấp rồi bấm Lấy cookie. Chỉ xuất cookie của tài khoản Muse đang đăng nhập.</p></div><section id="result" hidden><div class="result-head"><strong id="result-title"></strong><button id="clear" type="button" class="text-button">Xóa khỏi cửa sổ</button></div><ul id="cookie-list"></ul><details id="preview"><summary>Xem JSON chứa phiên đăng nhập</summary><textarea id="json" rows="7" readonly spellcheck="false" aria-label="JSON cookie"></textarea></details></section></div></div>
+ <div class="actions"><button type="button" id="copy" class="secondary" disabled>Sao chép JSON</button><button type="button" id="save" class="primary" disabled>Lưu file JSON</button></div>
+ <footer>Chỉ đọc cookie khi bạn bấm nút; xử lý trên máy của bạn.<br>File cookie là phiên đăng nhập. Chỉ lưu và sử dụng cho tài khoản của bạn.</footer>
+</main><script src="core.js"></script><script src="popup.js"></script></body></html>
