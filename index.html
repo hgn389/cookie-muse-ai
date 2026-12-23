@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for M.AI.S Cookie Exporter for Microsoft Edge.">
+<title>Privacy Policy | M.AI.S Cookie Exporter</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;line-height:1.7;background:#f5f7fb;color:#172033}body{margin:0;padding:32px 16px}main{max-width:820px;margin:auto;padding:32px;background:#fff;border:1px solid #dce3ee;border-radius:16px}h1{font-size:2rem;line-height:1.25}h2{font-size:1.25rem;margin-top:2rem}a{color:#1759b8;overflow-wrap:anywhere}li{margin:.45rem 0}@media(max-width:600px){main{padding:20px}h1{font-size:1.6rem}}@media(prefers-color-scheme:dark){:root{background:#101724;color:#e1e8f3}main{background:#182235;border-color:#33415a}a{color:#8ec4ff}}
+</style>
+</head>
+<body><main>
+<h1>Privacy Policy — M.AI.S Cookie Exporter</h1>
+<p>Effective date: December 23, 2026<br>Applies to M.AI.S Cookie Exporter for Microsoft Edge, version 1.0.2.</p>
+<h2>Purpose and developer</h2>
+<p>M.AI.S Cookie Exporter is maintained by hgn389 as part of Multi AI Studio. It exports your own signed-in Muse (muse.ai) session as JSON for manual import into the Multi AI Studio desktop application. This policy covers the extension, not the separate practices of Muse, Microsoft Edge, GitHub, or the desktop application.</p>
+<h2>Information accessed</h2>
+<p>Only after you click the button to read cookies, the extension requests cookies associated with muse.ai from the current browser cookie store. It filters them locally and exports only four supported session cookies with the root path for muse.ai or .muse.ai:</p>
+<ul><li>hatch_gw</li><li>hatch_native_auth_device</li><li>hatch_sess</li><li>hatch_vml</li></ul>
+<p>The JSON contains cookie names, values, domains, paths, security attributes, SameSite settings, and expiration information. Cookie values are authentication information and may grant access to your Muse session. The extension does not ask for or read your Muse password.</p>
+<p>The extension uses the active tab identifier, window, available URL, and cookie-store information to identify the browser context and preserve it when opening its expanded view or the Muse login page. It does not collect browsing history or monitor browsing activity. An optional account label is used locally to generate the export filename and is not included in the cookie JSON.</p>
+<h2>How information is used</h2>
+<p>Processing occurs locally to validate cookies, display results, and let you review the JSON. Only when you click the corresponding button does the extension copy the JSON to the clipboard or ask Microsoft Edge to save a local JSON file. Local diagnostics contain cookie counts and recognized cookie names, without cookie values.</p>
+<h2>Transmission and sharing</h2>
+<p>The extension does not send cookie data, account labels, or diagnostics to the developer or any remote server. It contains no advertising or analytics services. It does not sell or rent your information or use it for advertising, creditworthiness, or lending decisions. You decide whether to manually import the export into Multi AI Studio or share it elsewhere. Opening the Muse login page is an ordinary website visit governed by Muse's policies.</p>
+<h2>Storage and retention</h2>
+<p>The export is held in memory while the popup or expanded page is open. The extension does not save cookies or labels in extension storage. Clear removes the displayed export, and closing the popup or page ends that in-memory session. These actions do not delete browser cookies, saved files, or clipboard contents.</p>
+<p>Saved JSON files remain where you choose until you delete them. Clipboard contents are subject to your operating system, clipboard history, synchronization settings, and other applications. Labels in saved filenames remain until you rename or delete the file. The developer has no server-side copy to retrieve or delete.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>cookies:</strong> Read Muse cookies after your explicit action for session export. The extension does not modify or delete browser cookies.</li>
+<li><strong>Host access to https://muse.ai/*:</strong> Access Muse cookies required for the export feature.</li>
+<li><strong>downloads:</strong> Save locally generated JSON only when you click Save JSON and choose a destination.</li>
+<li><strong>clipboardWrite:</strong> Copy the export only when you click Copy JSON. The extension does not read your clipboard.</li>
+</ul>
+<p>All executable extension code is packaged with the extension. It does not load or execute remote code.</p>
+<h2>Your choices and security</h2>
+<p>You can choose not to read cookies, clear the displayed export, delete saved files, clear or overwrite your clipboard and clipboard history, manage Muse cookies through Microsoft Edge settings, or disable or uninstall the extension. Uninstalling does not remove exported files or clear your clipboard.</p>
+<p>Use the extension only for accounts you own or are authorized to manage. Treat exported JSON as a sensitive sign-in credential. Exports are plain JSON and are not encrypted by the extension. Do not post cookie values, exported JSON, or screenshots containing credentials in public issues. If an export is exposed, use Muse's available session-management and account-security controls to end affected sessions.</p>
+<h2>Policy changes</h2>
+<p>This policy will be updated when the extension's data practices change. The effective date above identifies this version.</p>
+<h2>Contact</h2>
+<p>For privacy questions, contact the maintainer through <a href="https://github.com/hgn389/cookie-muse-ai/issues">the project's GitHub Issues page</a>. Issues are public. Never include cookie values, exported files, passwords, or private account details.</p>
+</main></body>
+</html>
